@@ -1,0 +1,4 @@
+crewai
+crewai-tools
+load_dotenv
+langchain-huggingface
